@@ -1,0 +1,49 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Cuentas de cobro sin Word ni consecutivos perdidos",
+   "sub": "Así armamos las nuestras con una herramienta propia hecha con Claude."
+  },
+  {
+   "tipo": "punto",
+   "num": "01",
+   "titulo": "El problema: el mismo trabajo cada vez",
+   "texto": "Copiar la cuenta anterior en Word, cambiar fecha y valor, recordar el consecutivo y luego buscar dónde quedó el PDF. Cada cobro repite los mismos pasos.",
+   "dato": "Un consecutivo repetido o saltado complica el control."
+  },
+  {
+   "tipo": "punto",
+   "num": "02",
+   "titulo": "Cómo funciona",
+   "texto": "Llenamos los datos del cobro en un formulario. La herramienta asigna el consecutivo, arma la cuenta de cobro y genera el PDF.",
+   "dato": "Formulario → PDF con consecutivo → Drive y hoja de cobros"
+  },
+  {
+   "tipo": "punto",
+   "num": "03",
+   "titulo": "Todo queda registrado",
+   "texto": "El PDF se guarda en Google Drive y el cobro queda anotado en nuestra hoja de cobros y comisiones. Así sabemos qué se cobró, a quién y cuándo."
+  },
+  {
+   "tipo": "punto",
+   "num": "04",
+   "titulo": "Antes y después",
+   "texto": "Antes: plantilla, copiar, pegar y archivar a mano. Después: llenar un formulario y revisar el PDF antes de enviarlo.",
+   "dato": "La revisión final sigue siendo nuestra."
+  },
+  {
+   "tipo": "punto",
+   "num": "05",
+   "titulo": "Ojo: no es el documento soporte",
+   "texto": "La cuenta de cobro no reemplaza el documento soporte. Cuando una empresa te compra con cuenta de cobro, es ella, como compradora, quien debe generarlo.",
+   "dato": "Fuente: DIAN, documento soporte en adquisiciones a no obligados a facturar (Res. 000167 de 2021)."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Cómo llevas tus cuentas de cobro?",
+   "texto": "Cuéntanos si las haces en Word, en Excel o si ya las automatizaste.",
+   "cta": "Comenta o escríbenos por DM"
+  }
+ ]
+}
