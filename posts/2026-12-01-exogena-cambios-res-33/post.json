@@ -1,0 +1,9 @@
+{"slides": [
+{"tipo": "portada", "titulo": "Exógena 2026: lo que cambió la Resolución 000033", "sub": "La DIAN la expidió el 30 de octubre de 2026. Esto es lo que aplica al año gravable 2026, que se reporta en 2027."},
+{"tipo": "punto", "num": "01", "titulo": "El GMF pasa a concepto general", "texto": "El concepto 5101 (GMF) estaba en la información de los fondos de pensiones obligatorias. Ahora pasa a los conceptos generales de pagos o abonos en cuenta.", "dato": "Aplica desde el año gravable 2026."},
+{"tipo": "punto", "num": "02", "titulo": "Devoluciones sin cliente identificado", "texto": "El IVA de devoluciones en ventas a adquirentes no identificados se reporta acumulado en un solo registro: 222222222, CONSUMIDOR FINAL, tipo de documento 43.", "dato": "Formato 1005 (IVA descontable)."},
+{"tipo": "punto", "num": "03", "titulo": "Ingresos recibidos para terceros", "texto": "El formato 1647 incluye los ingresos recibidos para terceros residentes y sociedades domiciliadas en Colombia, sean o no de fuente nacional.", "dato": "Aplica desde el año gravable 2026."},
+{"tipo": "punto", "num": "04", "titulo": "Lo que llega después", "texto": "Otros cambios no son para este reporte: préstamos (formato 1026) y descuentos tributarios aplican desde el año gravable 2027; el nuevo formato 2624 del GMF, desde el 2028.", "dato": "No adelantes cambios que todavía no te aplican."},
+{"tipo": "punto", "num": "05", "titulo": "Qué revisar desde diciembre", "texto": "Mira dónde queda el GMF en tu plan de cuentas, cómo registras las devoluciones a consumidor final y si recibes ingresos para terceros. Ajustar ahora evita reprocesos.", "dato": "Fuente: Res. DIAN 000033 de 2026 (Diario Oficial 53.674) e INCP."},
+{"tipo": "cierre", "titulo": "¿Ya revisaste tu parametrización?", "texto": "Cuéntanos qué formato de exógena te da más trabajo cada año.", "cta": "Comenta o escríbenos por DM"}
+]}
