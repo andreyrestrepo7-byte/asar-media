@@ -1,0 +1,70 @@
+{
+ "voz": "alex",
+ "musica": true,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Ya aplica o todavía no?",
+   "resaltar": [
+    "todavía",
+    "no?"
+   ],
+   "sub": "Exógena AG 2026 · Resolución 000033",
+   "voz": "La Dian cambió la exógena. Pero no todo aplica para el próximo reporte."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Ya aplica: AG 2026",
+   "icono": "check",
+   "items": [
+    "GMF: concepto 5101",
+    "IVA devoluciones: 222222222",
+    "1647: ingresos de terceros"
+   ],
+   "voz": "Para el año dos mil veintiséis ya aplican estos tres cambios."
+  },
+  {
+   "tipo": "antes_despues",
+   "antes": "5101 en fondos de pensiones",
+   "despues": "5101 en pagos o abonos",
+   "voz": "El gravamen financiero, cincuenta y uno cero uno, pasa a pagos o abonos en cuenta."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Todavía no aplica",
+   "icono": "x",
+   "items": [
+    "Préstamos: formato 1026",
+    "Descuentos: formato 1004",
+    "GMF: formato 2624"
+   ],
+   "voz": "Préstamos y descuentos, desde dos mil veintisiete. El nuevo formato del gravamen, desde dos mil veintiocho."
+  },
+  {
+   "tipo": "frase",
+   "lineas": [
+    "Ajusta lo que aplica.",
+    "Lo demás, a su tiempo."
+   ],
+   "grande": true,
+   "voz": "Ajusta primero lo que sí aplica. Lo demás, a su tiempo."
+  },
+  {
+   "tipo": "proceso",
+   "titulo": "Revísalo en diciembre",
+   "pasos": [
+    "Ubica el GMF",
+    "Revisa devoluciones",
+    "Marca ingresos de terceros"
+   ],
+   "voz": "Revisa tu plan de cuentas y tu software antes del cierre."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Somos ASAR",
+   "cta": "Escríbenos por DM",
+   "voz": "¿Revisamos tu exógena? Escríbenos por mensaje directo. Somos Asar."
+  }
+ ],
+ "rapidez": 1.1
+}
