@@ -1,0 +1,50 @@
+{
+ "slides": [
+  {
+   "tipo": "portada",
+   "titulo": "Pídele a la IA una fórmula de Excel que sí funcione",
+   "sub": "5 pasos para que te entienda a la primera y no pierdas la tarde corrigiendo."
+  },
+  {
+   "tipo": "punto",
+   "num": "01",
+   "titulo": "Describe tus columnas",
+   "texto": "Di qué hay en cada columna y en qué fila empiezan los datos. Sin eso, la IA adivina dónde está cada cosa.",
+   "dato": "Ejemplo: A = NIT, B = fecha (dd/mm/aaaa), C = valor, datos desde la fila 2."
+  },
+  {
+   "tipo": "punto",
+   "num": "02",
+   "titulo": "Explica la regla con tus palabras",
+   "texto": "Escríbela como se la explicarías a un auxiliar nuevo: qué debe pasar si se cumple la condición y qué si no se cumple.",
+   "dato": "Si el valor supera la base de la celda F1, calcula; si no, deja cero."
+  },
+  {
+   "tipo": "punto",
+   "num": "03",
+   "titulo": "Di qué Excel usas",
+   "texto": "En español las funciones cambian de nombre (SI, no IF) y el separador puede ser punto y coma o coma según tu configuración regional.",
+   "dato": "BUSCARX no existe en Excel 2016 ni 2019. Si no lo dices, la fórmula puede fallar."
+  },
+  {
+   "tipo": "punto",
+   "num": "04",
+   "titulo": "Pide explicación y casos de prueba",
+   "texto": "Pide que te explique la fórmula paso a paso y que te dé tres casos con el resultado esperado, incluido uno en el límite.",
+   "dato": "Si no entiendes la fórmula, no la uses todavía."
+  },
+  {
+   "tipo": "punto",
+   "num": "05",
+   "titulo": "Pruébala en una copia",
+   "texto": "Pégala en una copia del archivo y compárala con casos que ya calculaste a mano. Cuando cuadre, la llevas al archivo del mes.",
+   "dato": "Usa datos inventados para pedirla; los de tus clientes no salen del archivo."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Qué fórmula te gustaría automatizar?",
+   "texto": "Cuéntanos en los comentarios y te mostramos cómo pedirla paso a paso.",
+   "cta": "Comenta FÓRMULA"
+  }
+ ]
+}
