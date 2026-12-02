@@ -1,0 +1,71 @@
+{
+ "voz": "alex",
+ "musica": true,
+ "escenas": [
+  {
+   "tipo": "gancho",
+   "texto": "¿Quién se sacó a quién?",
+   "resaltar": [
+    "quién?"
+   ],
+   "sub": "Amigo secreto sin papelitos",
+   "voz": "Amigo secreto con papelitos: alguien se saca a sí mismo y toca repetir."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Lo que pasa con papelitos",
+   "icono": "x",
+   "items": [
+    "Te sacas a ti mismo",
+    "Toca repetir el sorteo",
+    "Alguien ve el papelito"
+   ],
+   "voz": "Te sacas a ti mismo, se daña el sorteo y alguien alcanza a ver el papelito."
+  },
+  {
+   "tipo": "proceso",
+   "titulo": "Lo hicimos con Claude",
+   "pasos": [
+    "Escribes los nombres",
+    "Tocas Sortear",
+    "Pasan el celular"
+   ],
+   "voz": "Por eso lo hicimos con Claude: escribes los nombres, tocas sortear y pasan el celular."
+  },
+  {
+   "tipo": "pantalla",
+   "titulo": "Cada uno ve el suyo",
+   "app": "Amigo secreto · A.S.A.R.",
+   "filas": 5,
+   "listo": "Todos vieron el suyo",
+   "voz": "Cada uno toca su nombre y ve, a solas, a quién le va a regalar."
+  },
+  {
+   "tipo": "lista",
+   "titulo": "Las reglas del sorteo",
+   "icono": "check",
+   "items": [
+    "Nadie se saca a sí mismo",
+    "Nadie se repite",
+    "Sin parejas cruzadas"
+   ],
+   "voz": "Nadie se saca a sí mismo, nadie se repite y no quedan parejas cruzadas."
+  },
+  {
+   "tipo": "frase",
+   "lineas": [
+    "Hoy, el amigo secreto.",
+    "Mañana, tus procesos."
+   ],
+   "grande": true,
+   "voz": "Hoy, el amigo secreto. Con la misma lógica automatizamos procesos contables repetitivos."
+  },
+  {
+   "tipo": "cierre",
+   "texto": "Somos ASAR",
+   "cta": "Escríbenos por DM",
+   "voz": "¿Lo quieres para tu oficina? Escríbenos por mensaje directo. Somos Asar."
+  }
+ ],
+ "rapidez": 1.1
+}
