@@ -1,0 +1,9 @@
+{"slides": [
+{"tipo": "portada", "titulo": "Cierre 2026: 5 revisiones antes del 31 de diciembre", "sub": "Lo que revises en diciembre no tendrás que arreglarlo en enero, ni en la exógena."},
+{"tipo": "punto", "num": "01", "titulo": "Bancos conciliados", "texto": "Concilia todas las cuentas bancarias hasta noviembre y depura las partidas pendientes. En diciembre solo debería quedarte el último mes.", "dato": "Una partida conciliatoria de hace meses es una pregunta segura en enero."},
+{"tipo": "punto", "num": "02", "titulo": "Compras contra la DIAN", "texto": "Descarga el listado de documentos recibidos del portal de facturación electrónica de la DIAN y crúzalo con lo causado. Lo que falte, cáusalo antes de cerrar.", "dato": "Cruza por CUFE o por número de factura y NIT, no por valor."},
+{"tipo": "punto", "num": "03", "titulo": "Saldos por tercero", "texto": "Revisa cartera y proveedores tercero por tercero: anticipos sin cruzar, saldos contrarios a la naturaleza de la cuenta y terceros duplicados.", "dato": "Son los mismos saldos que después se reportan en la exógena."},
+{"tipo": "punto", "num": "04", "titulo": "Impuestos que cuadren", "texto": "El saldo de retenciones e IVA por pagar debe coincidir con lo que declaraste. Si no cuadra, busca la diferencia ahora y no cuando llegue el requerimiento."},
+{"tipo": "punto", "num": "05", "titulo": "Ajustes con soporte", "texto": "Confirma que las depreciaciones y amortizaciones de todos los meses estén causadas, y guarda el soporte de cada ajuste del cierre en una sola carpeta.", "dato": "Si mañana te preguntan por qué, la respuesta ya está escrita."},
+{"tipo": "cierre", "titulo": "Diciembre se cierra en diciembre", "texto": "Guarda esta lista y compártela con tu equipo. ¿Cuál de estas revisiones te quita más tiempo?", "cta": "Comenta o escríbenos por DM"}
+]}
